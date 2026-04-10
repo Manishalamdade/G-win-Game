@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>G WIN - Metro Lottery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Playfair+Display:ital,wght@1,700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="app-wrapper">
+
+    <!-- ══ HEADER ══════════════════════════════════════════════ -->
+    <header class="app-header">
+      <div class="header-center-group">
+        <div class="header-left-cluster">
+          <div class="header-icon-btn"><img src="assets/Key.png" alt="Admin" /></div>
+          <div class="header-icon-btn"><img src="assets/Setting.png" alt="Settings" /></div>
+        </div>
+
+        <div class="header-logo">
+          <img src="assets/g-win.png" alt="G WIN" />
+        </div>
+
+        <div class="header-right-cluster">
+          <div class="header-icon-btn report-icon"><img src="assets/pagefold.png" alt="Report" /></div>
+          <div class="power-reload-group">
+            <div class="header-icon-btn power-icon"><img src="assets/StartButton.png" alt="Power" /></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-info-badge">Akda Min : 5 Max : 10000</div>
+    </header>
+
+    <!-- ══ MAIN ════════════════════════════════════════════════ -->
+    <main class="main-layout">
+
+      <!-- LEFT GRID PANEL -->
+      <div class="panel grid-panel" id="left-grid"></div>
+
+      <!-- CENTER PANEL -->
+      <section class="center-panel">
+
+        <div class="tran-boxes">
+          <div class="tran-box"><span>Last Tran. No.</span></div>
+          <div class="tran-box"><span>Last Tran. Pts.</span></div>
+        </div>
+
+        <div class="metro-title-row">
+          <span class="ornament ornament-l">
+            <img src="assets/Design2.png" alt="" />
+          </span>
+          <h1 class="metro-title">
+            <img src="assets/Metro.png" alt="Metro" />
+          </h1>
+          <span class="ornament ornament-r">
+            <img src="assets/Design.png" alt="" />
+          </span>
+        </div>
+
+        <div class="tran-id">Tran Id: 0</div>
+
+        <div class="info-bar">
+          <div class="info-group">
+            <label class="info-label">Server Time</label>
+            <div class="info-value" id="server-time">01-04-2026 2:38:58 PM</div>
+          </div>
+          <div class="info-group">
+            <label class="info-label">Player ID</label>
+            <div class="info-value player-id">19200026</div>
+          </div>
+        </div>
+
+        <div class="big-display">
+          <div class="digit-box"><span>8</span></div>
+          <div class="digit-box"><span>9</span></div>
+          <div class="digit-box"><span>0</span></div>
+        </div>
+
+        <div class="status-row">
+          <div class="timer-box">08:50</div>
+          <div class="result-small">7</div>
+        </div>
+
+        <div class="history-grid">
+          <div class="history-item">05:35<br />557<br />7</div>
+          <div class="history-item">05:30<br />399<br />1</div>
+          <div class="history-item">05:25<br />680<br />4</div>
+          <div class="history-item">05:20<br />690<br />5</div>
+          <div class="history-item">05:15<br />237<br />2</div>
+          <div class="history-item">05:10<br />888<br />4</div>
+
+        </div>
+
+        <div class="chips-row">
+          <div class="chip" style="--chip-bg:#2196F3"><span>1</span></div>
+          <div class="chip" style="--chip-bg:#906a46"><span>2</span></div>
+          <div class="chip" style="--chip-bg:#E91E63"><span>5</span></div>
+          <div class="chip" style="--chip-bg:#f0ec13"><span>10</span></div>
+          <div class="chip" style="--chip-bg:#22227a"><span>25</span></div>
+          <div class="chip" style="--chip-bg:#460995"><span>50</span></div>
+          <div class="chip" style="--chip-bg:#4CAF50"><span>100</span></div>
+          <div class="chip" style="--chip-bg:#0d4284"><span>500</span></div>
+          <div class="chip" style="--chip-bg:#38d1bc"><span>1k</span></div>
+          <div class="chip" style="--chip-bg:#ec4f4a"><span>5k</span></div>
+        </div>
+
+        <!-- Mobile-only grid toggle buttons (hidden on desktop via CSS) -->
+        <div class="mobile-grid-row" style="display:none">
+          <button class="mobile-grid-btn" id="toggle-left-grid">▼ Left Grid (100–229)</button>
+          <button class="mobile-grid-btn" id="toggle-right-grid">▼ Right Grid (400–529)</button>
+        </div>
+
+        <input type="text" class="barcode-input" placeholder="Press F12 For Scanning Barcode.." />
+
+      </section>
+
+      <!-- RIGHT GRID PANEL -->
+      <div class="panel grid-panel" id="right-grid"></div>
+
+      <!-- VERTICAL POINTER BAR -->
+      <div class="pointer-bar" id="right-pointers"></div>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside class="panel right-sidebar">
+        <div class="sidebar-btn akdax">AKdaX9</div>
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-btn title1">SP</div>
+        <div class="sidebar-ornament"><img src="assets/ornament.png" alt="" /></div>
+        <div class="sidebar-btn">SPX150</div>
+        <div class="sidebar-label">Min :</div>
+        <div class="sidebar-label">5</div>
+        <div class="sidebar-label">Max :</div>
+        <div class="sidebar-label">5000</div>
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-btn title">DP</div>
+        <div class="sidebar-ornament"><img src="assets/ornament.png" alt="" /></div>
+        <div class="sidebar-btn">DPX300</div>
+        <div class="sidebar-label">Min :</div>
+        <div class="sidebar-label">5</div>
+        <div class="sidebar-label">Max :</div>
+        <div class="sidebar-label">2500</div>
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-btn title2">TripleX10</div </aside>
+
+    </main>
+
+    <!-- ══ FOOTER ══════════════════════════════════════════════ -->
+    <footer class="app-footer">
+      <div class="points-bar">
+        <div class="points-section">
+          <span>Points :</span><span>880.00</span>
+        </div>
+        <div class="points-section">
+          <span>Bet Points:</span><span>0</span>
+        </div>
+      </div>
+      <div class="action-buttons">
+        <button class="action-btn buy" title="Buy"></button>
+        <button class="action-btn reprint" title="Reprint"></button>
+        <button class="action-btn cancel" title="Cancel"></button>
+        <button class="action-btn clear" title="Clear"></button>
+        <button class="action-btn advance" title="Advance"></button>
+        <button class="action-btn result" title="Result"></button>
+
+
+      </div>
+    </footer>
+
+  </div><!-- /.app-wrapper -->
+
+  <script src="script.js"></script>
+
+  <script>
+    /* Show mobile grid toggle buttons only on small screens */
+    function checkMobileGridRow() {
+      const row = document.querySelector('.mobile-grid-row');
+      if (!row) return;
+      row.style.display = window.innerWidth <= 767 ? 'flex' : 'none';
+    }
+    window.addEventListener('resize', checkMobileGridRow);
+    document.addEventListener('DOMContentLoaded', checkbilw)  </script>
+</body>
+
+</html>
